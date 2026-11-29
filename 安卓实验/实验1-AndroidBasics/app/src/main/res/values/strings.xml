@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">实验1-Android开发基础</string>
+
+    <string name="hello_title">Hello Android</string>
+    <string name="student_info">袁禾 · 121052024064</string>
+    <string name="intro">这是我的第一个 Android 工程。\n点击下方按钮，观察计数变化与 Toast 提示；\n打开 Logcat 并过滤 MainActivity，可查看生命周期回调顺序。</string>
+
+    <string name="click_count_zero">已点击 0 次</string>
+    <string name="click_count">已点击 %1$d 次</string>
+    <string name="toast_clicked">第 %1$d 次点击</string>
+    <string name="btn_click">点我一下</string>
+    <string name="lifecycle_note">Logcat 过滤 TAG：MainActivity</string>
+</resources>
